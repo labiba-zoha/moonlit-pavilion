@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moonlit Pavilion · 月影藏经阁</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon192.png" type="image/png">
+<meta name="theme-color" content="#241118">
+<link rel="stylesheet" href="style.css">
+<main id="room">
+ <div id="dust"></div>
+ <header>
+  <button type="button" id="level" onclick="elevator()" aria-label="Ascend pavilion floors"></button>
+  <button type="button" onclick="openExplore('tomato')">Scrolls</button>
+  <button type="button" onclick="shelf()">Bookcase</button>
+  <button type="button" id="adminBtn" onclick="openAdminPanel()" title="Pavilion Master (Owner Admin)">👑 Admin</button>
+  <button type="button" id="starsBadge" onclick="scholarWardrobe()" title="Spirit Jade & Scholar Rank">✦ 20</button>
+  <button type="button" id="profile" onclick="customize()" aria-label="Customize scholar appearance"></button>
+ </header>
+ <div id="hall">
+  <section id="objects"></section>
+  <div id="hero"></div>
+ </div>
+ <button type="button" id="west" aria-label="Walk west" onclick="stride(-1)">‹</button>
+ <button type="button" id="east" aria-label="Walk east" onclick="stride(1)">›</button>
+ <aside id="tip"></aside>
+ <div id="sitBar" aria-live="polite"></div>
+ <nav></nav>
+</main>
+<div id="portal" aria-hidden="true">
+ <div class="portal-ring">
+  <span id="portalIcon">📜</span>
+  <b id="portalTitle">Unfurling scroll…</b>
+ </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog>
+ <button type="button" id="close" aria-label="Close">×</button>
+ <article></article>
+</dialog>
+<input hidden type="file" id="file" accept=".pdf,.txt,.epub,.md,.html,.htm,application/pdf,text/plain,application/epub+zip">
+<script src="stories.js"></script>
+<script src="fx.js"></script>
+<script src="game.js"></script>
+<script src="translator.js"></script>
+<script src="catalog.js"></script>
+<script src="admin.js"></script>
+<script src="floors.js"></script>
+</html>
